@@ -1,6 +1,6 @@
 `SummerJS(query, data)`
 
-**Description**: Intiates SummerJS.
+**Description**: Intiates SummerJS. No changes to the input element are preserved, and content inside the element will remain the same.
 
 **Parameters**:
 
